@@ -4,7 +4,7 @@ An interactive Power BI dashboard simulating a real-time Security Operations Cen
 
 ## 📸 Dashboard Preview
 
-![Dashboard Screenshot](screenshots/dashboard-main.png)
+![Dashboard Screenshot](Screenshot 2026-08-01 173952.png)
 
 ## 📊 Overview
 
